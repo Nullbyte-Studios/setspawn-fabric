@@ -1,0 +1,27 @@
+mod.id = "setspawn"
+mod.name = "SetSpawn"
+mod.version = "1.0.0"
+
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19-SNAPSHOT"
+
+["1.21.1"]
+mod.mc_compat = ">=1.21 <=1.21.1"
+mod.mc_releases = ["1.21", "1.21.1"]
+deps.fabric_api = "0.116.18+1.21.1"
+deps.permissions_api = "0.3.1"
+deps.placeholder_api = "2.4.2+1.21"
+
+["1.21.11"]
+mod.mc_compat = "1.21.11"
+mod.mc_releases = ["1.21.11"]
+deps.fabric_api = "0.141.6+1.21.11"
+deps.permissions_api = "0.6.1"
+deps.placeholder_api = "2.8.2+1.21.10"
+
+["26.3"]
+mod.mc_compat = "~26.3"
+mod.mc_releases = ["26.3"]
+deps.fabric_api = "0.168.0+26.3"
+deps.permissions_api = "0.7.2"
+deps.placeholder_api = "3.2.0+26.3"

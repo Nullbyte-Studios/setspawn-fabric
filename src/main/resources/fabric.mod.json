@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "Set your server's spawn and teleport back to it. Fabric port of SetSpawn.",
+  "authors": ["PandaUprising"],
+  "contributors": ["Nullbyte Studios (Fabric port)"],
+  "contact": {
+    "homepage": "https://github.com/Nullbyte-Studios/setspawn-fabric",
+    "sources": "https://github.com/Nullbyte-Studios/setspawn-fabric",
+    "issues": "https://github.com/Nullbyte-Studios/setspawn-fabric/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/setspawn/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["me.pandauprising.setspawn.SetSpawn"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "minecraft": "${minecraft}",
+    "fabric-api": "*",
+    "fabric-permissions-api-v0": "*",
+    "placeholder-api": "*"
+  }
+}
